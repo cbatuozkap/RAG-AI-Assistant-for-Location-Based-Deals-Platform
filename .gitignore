@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+data/vectorstore/
+data/processed/
+data/raw/
+*.log
+.DS_Store

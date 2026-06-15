@@ -1,0 +1,7 @@
+chromadb
+google-generativeai
+sentence-transformers
+pandas
+fastapi
+uvicorn
+python-dotenv
