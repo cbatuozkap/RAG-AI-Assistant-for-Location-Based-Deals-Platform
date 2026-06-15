@@ -1,4 +1,4 @@
-# Yakalamac YZA
+# RAG-AI-Assistant-for-Location-Based-Deals-Platform
 
 Yakalamaç uygulaması için RAG tabanlı yemek asistanı.
 
